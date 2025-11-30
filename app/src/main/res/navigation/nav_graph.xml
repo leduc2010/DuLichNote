@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFrg">
+
+    <fragment
+        android:id="@+id/splashFrg"
+        android:name="com.duc.dulichnote.view.fragment.SplashFrg"
+        android:label="Splash">
+
+        <action
+            android:id="@+id/action_splash_to_homeFrg"
+            app:destination="@id/homeFrg" />
+    </fragment>
+    <fragment
+        android:id="@+id/homeFrg"
+        android:name="com.duc.dulichnote.view.fragment.HomeFrg"
+        android:label="Home">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/placeMapFrg"
+        android:name="com.duc.dulichnote.view.fragment.PlaceMapFrg"
+        android:label="Splash">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/noteFragment"
+        android:name="com.duc.dulichnote.view.fragment.NotesFrg"
+        android:label="Note">
+        <argument
+            android:name="placeName"
+            app:argType="string" />
+    </fragment>
+</navigation>

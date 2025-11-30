@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">DuLichNote</string>
+    <string name="txt_option">Option</string>
+    <string name="txt_location">Location</string>
+    <string name="txt_home">Home</string>
+    <string name="txt_ha_noi">Ha Noi</string>
+    <string name="txt_ho_guom">Hồ gươm</string>
+    <string name="txt_explore_the_beauty_of_hanoi">Explore the\nBeauty of <font color="#FFA500">HaNoi</font></string>
+    <string name="txt_ho_guom_desc">Describe</string>
+    <string name="txt_ghi_ch">Ghi chú:</string>
+    <string name="txt_luu">Lưu</string>
+    <string name="txt_notes">Notes</string>
+    <string name="txt_note">Note</string>
+</resources>

@@ -1,0 +1,35 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/mapFragment"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ImageView
+        android:id="@+id/ivGps"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="20dp"
+        android:src="@mipmap/ic_gps"
+        app:tint="@color/blue"
+        tools:ignore="ContentDescription" />
+
+
+    <ImageView
+        android:id="@+id/ivPlace"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="start|end"
+        android:layout_margin="20dp"
+        android:src="@mipmap/ic_map"
+        app:tint="@color/blue"
+        tools:ignore="ContentDescription" />
+
+
+</FrameLayout>
